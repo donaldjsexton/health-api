@@ -1,0 +1,28 @@
+{
+  "name": "health-api-assessment",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "predev": "node scripts/check-node.mjs && node scripts/clean-next.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "engines": {
+    "node": ">=18.17.0 <23"
+  },
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "eslint": "8.57.1",
+    "eslint-config-next": "^16.1.1",
+    "typescript": "5.7.2"
+  }
+}
